@@ -1,7 +1,7 @@
 #!/bin/sh
 # ---------------------------------------------------------------------------
 # Turns the one backup in demo/ into the default data that reset.sh returns to every night.
-# Run as root once, and again after replacing the backup or updating the image.
+# Run as root once, and again after replacing the backup.
 # The backup brings its own users and settings, so the demo needs no setup wizard first.
 # Make the backup on the release the demo runs: one from a newer JAI Tool cannot be restored.
 # ---------------------------------------------------------------------------
