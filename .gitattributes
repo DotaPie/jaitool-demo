@@ -1,0 +1,5 @@
+# The repo is LF on every machine: a shell script with CRLF fails to run.
+* text=auto eol=lf
+
+# Encrypted backups: never touched as text.
+*.jtbak binary
