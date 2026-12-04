@@ -20,7 +20,7 @@ services:
         target: /docker-entrypoint-initdb.d/01-create-app-role.sql
 
   web:
-    image: ghcr.io/dotapie/jaitool:latest
+    image: ghcr.io/dotapie/jaitool:0.9.0
     env_file: .env
     depends_on: [db]
     volumes:
